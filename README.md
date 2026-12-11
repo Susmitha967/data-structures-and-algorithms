@@ -70,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0210-course-schedule-ii](https://github.com/Susmitha967/data-structures-and-algorithms/tree/master/0210-course-schedule-ii) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/Susmitha967/data-structures-and-algorithms/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0449-serialize-and-deserialize-bst](https://github.com/Susmitha967/data-structures-and-algorithms/tree/master/0449-serialize-and-deserialize-bst) |
+| [0542-01-matrix](https://github.com/Susmitha967/data-structures-and-algorithms/tree/master/0542-01-matrix) |
 | [0547-number-of-provinces](https://github.com/Susmitha967/data-structures-and-algorithms/tree/master/0547-number-of-provinces) |
 | [0662-maximum-width-of-binary-tree](https://github.com/Susmitha967/data-structures-and-algorithms/tree/master/0662-maximum-width-of-binary-tree) |
 | [0733-flood-fill](https://github.com/Susmitha967/data-structures-and-algorithms/tree/master/0733-flood-fill) |
@@ -133,6 +134,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0130-surrounded-regions](https://github.com/Susmitha967/data-structures-and-algorithms/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/Susmitha967/data-structures-and-algorithms/tree/master/0200-number-of-islands) |
 | [0347-top-k-frequent-elements](https://github.com/Susmitha967/data-structures-and-algorithms/tree/master/0347-top-k-frequent-elements) |
+| [0542-01-matrix](https://github.com/Susmitha967/data-structures-and-algorithms/tree/master/0542-01-matrix) |
 | [0733-flood-fill](https://github.com/Susmitha967/data-structures-and-algorithms/tree/master/0733-flood-fill) |
 | [0994-rotting-oranges](https://github.com/Susmitha967/data-structures-and-algorithms/tree/master/0994-rotting-oranges) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/Susmitha967/data-structures-and-algorithms/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
@@ -190,6 +192,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0124-binary-tree-maximum-path-sum](https://github.com/Susmitha967/data-structures-and-algorithms/tree/master/0124-binary-tree-maximum-path-sum) |
+| [0542-01-matrix](https://github.com/Susmitha967/data-structures-and-algorithms/tree/master/0542-01-matrix) |
 ## DP on Trees
 |  |
 | ------- |
@@ -267,6 +270,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0079-word-search](https://github.com/Susmitha967/data-structures-and-algorithms/tree/master/0079-word-search) |
 | [0130-surrounded-regions](https://github.com/Susmitha967/data-structures-and-algorithms/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/Susmitha967/data-structures-and-algorithms/tree/master/0200-number-of-islands) |
+| [0542-01-matrix](https://github.com/Susmitha967/data-structures-and-algorithms/tree/master/0542-01-matrix) |
 | [0733-flood-fill](https://github.com/Susmitha967/data-structures-and-algorithms/tree/master/0733-flood-fill) |
 | [0994-rotting-oranges](https://github.com/Susmitha967/data-structures-and-algorithms/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/Susmitha967/data-structures-and-algorithms/tree/master/1020-number-of-enclaves) |
