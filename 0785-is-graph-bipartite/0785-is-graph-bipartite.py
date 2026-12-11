@@ -1,25 +1,20 @@
 class Solution:
-    def bfs(self,start,adj,color):
-        q = deque()
-        q.append(start)
-        color[start] = 0
-        while q:
-            node = q.popleft()
-
-            for it in adj[node]:
-                if color[it] == -1:
-                    color[it] = 1 - color[node]
-                    q.append(it)
-                elif color[it] == color[node]:
+    def dfs(self,node,col,parent,vis,graph,color):
+        vis[node] = 1
+        color[node] = col 
+        for it in graph[node]:
+            if not vis[it]:
+                if (self.dfs(it,(not col),node,vis,graph,color) == False):
                     return False
-        return True
-
+            elif color[it] == col:
+                return False
+        return True 
     def isBipartite(self, graph: list[list[int]]) -> bool:
-        
+        vis = [0]*len(graph)
         color = [-1]*len(graph)
-
         for i in range(len(graph)):
-            if color[i] == -1:
-                if self.bfs(i,graph,color) == False:
+            if not vis[i]:
+                if(self.dfs(i,0,-1,vis,graph,color) == False):
                     return False
         return True
+    
