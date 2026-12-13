@@ -3,28 +3,29 @@ class Solution:
         vis[node] = 1
         pathVis[node] = 1
         check[node] = 0
-        for i in adj[node]:
-            if vis[i] == 0:
-                if self.dfs(i,vis,pathVis,adj,check):
+        for it in adj[node]:
+            if not vis[it]:
+                # check[it] = 0
+                if(self.dfs(it,vis,pathVis,adj,check)):
                     return True
-            elif pathVis[i] == 1:
+            elif pathVis[it]:
+                # check[it] = 0
                 return True
         check[node] = 1
         pathVis[node] = 0
-        
-        return False 
+        return False
+
     def eventualSafeNodes(self, edges: list[list[int]]) -> list[int]:
-        vis = [0]*len(edges)
-        pathVis = [0]*len(edges)
-        check = [0]*len(edges)
+        V = len(edges)
+        vis = [0]*V
+        pathVis = [0]*V
+        check = [0]*V
         for i in range(len(edges)):
-            if vis[i] == 0:
+            if not vis[i]:
                 self.dfs(i,vis,pathVis,edges,check)
-                    
-        
+
         safeNodes = []
         for i in range(len(edges)):
             if check[i] == 1:
                 safeNodes.append(i)
         return safeNodes
-        
