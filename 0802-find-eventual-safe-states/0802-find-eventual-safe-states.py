@@ -1,31 +1,29 @@
 class Solution:
-    def dfs(self,node,vis,pathVis,adj,check):
-        vis[node] = 1
-        pathVis[node] = 1
-        check[node] = 0
-        for it in adj[node]:
-            if not vis[it]:
-                # check[it] = 0
-                if(self.dfs(it,vis,pathVis,adj,check)):
-                    return True
-            elif pathVis[it]:
-                # check[it] = 0
-                return True
-        check[node] = 1
-        pathVis[node] = 0
-        return False
+    
 
     def eventualSafeNodes(self, edges: list[list[int]]) -> list[int]:
         V = len(edges)
         vis = [0]*V
-        pathVis = [0]*V
-        check = [0]*V
-        for i in range(len(edges)):
-            if not vis[i]:
-                self.dfs(i,vis,pathVis,edges,check)
-
+        adjRev = [[] for _ in range(V)]
+        indegree = [0]*V
+        for i in range(V):
+            for it in edges[i]:
+                adjRev[it].append(i)
+                indegree[i] += 1
+        
+        q = deque()
+        for i in range(V):
+            if indegree[i] == 0:
+                q.append(i)
         safeNodes = []
-        for i in range(len(edges)):
-            if check[i] == 1:
-                safeNodes.append(i)
-        return safeNodes
+        while q:
+            node = q.popleft()
+            safeNodes.append(node)
+            for it in adjRev[node]:
+                indegree[it] -= 1
+                if indegree[it] == 0:
+                    q.append(it)
+            
+        return sorted(safeNodes)
+
+            
