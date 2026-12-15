@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0014-longest-common-prefix](https://github.com/Susmitha967/data-structures-and-algorithms/tree/master/0014-longest-common-prefix) |
 | [0079-word-search](https://github.com/Susmitha967/data-structures-and-algorithms/tree/master/0079-word-search) |
+| [0127-word-ladder](https://github.com/Susmitha967/data-structures-and-algorithms/tree/master/0127-word-ladder) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/Susmitha967/data-structures-and-algorithms/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0449-serialize-and-deserialize-bst](https://github.com/Susmitha967/data-structures-and-algorithms/tree/master/0449-serialize-and-deserialize-bst) |
 ## Tree
@@ -63,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0107-binary-tree-level-order-traversal-ii](https://github.com/Susmitha967/data-structures-and-algorithms/tree/master/0107-binary-tree-level-order-traversal-ii) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/Susmitha967/data-structures-and-algorithms/tree/master/0116-populating-next-right-pointers-in-each-node) |
+| [0127-word-ladder](https://github.com/Susmitha967/data-structures-and-algorithms/tree/master/0127-word-ladder) |
 | [0130-surrounded-regions](https://github.com/Susmitha967/data-structures-and-algorithms/tree/master/0130-surrounded-regions) |
 | [0199-binary-tree-right-side-view](https://github.com/Susmitha967/data-structures-and-algorithms/tree/master/0199-binary-tree-right-side-view) |
 | [0200-number-of-islands](https://github.com/Susmitha967/data-structures-and-algorithms/tree/master/0200-number-of-islands) |
@@ -145,6 +147,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/Susmitha967/data-structures-and-algorithms/tree/master/0001-two-sum) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/Susmitha967/data-structures-and-algorithms/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
+| [0127-word-ladder](https://github.com/Susmitha967/data-structures-and-algorithms/tree/master/0127-word-ladder) |
 | [0347-top-k-frequent-elements](https://github.com/Susmitha967/data-structures-and-algorithms/tree/master/0347-top-k-frequent-elements) |
 ## Divide and Conquer
 |  |
@@ -304,4 +307,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/Susmitha967/data-structures-and-algorithms/tree/master/0207-course-schedule) |
+## Bidirectional Search
+|  |
+| ------- |
+| [0127-word-ladder](https://github.com/Susmitha967/data-structures-and-algorithms/tree/master/0127-word-ladder) |
 <!---LeetCode Topics End-->
