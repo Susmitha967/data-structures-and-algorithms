@@ -1,6 +1,5 @@
 class Solution:
     def findCheapestPrice(self, n: int, flights: list[list[int]], src: int, dst: int, k: int) -> int:
-        
         adj = [[] for _ in range(n)]
         for u,v,w in flights: 
             adj[u].append((v,w))
@@ -10,10 +9,8 @@ class Solution:
         dist[src] = 0
         while q:
             stops,node,distance = q.popleft()
-
             if stops > k:
                 continue
-
             for adjNode, w in adj[node]:
                 # newCost = distance + w
                 if distance + w < dist[adjNode]:
